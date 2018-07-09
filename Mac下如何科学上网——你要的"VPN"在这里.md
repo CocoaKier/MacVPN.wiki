@@ -41,7 +41,7 @@ https://portal.holytech.tech/knowledgebase.php
 支付完成后，服务-我的服务，进入产品详情页（下图），可以看到已经有很多IP可以供你使用了。这里展示的是ss配置信息，你还需要一个ss客户端。先点击"下载所有配置文件"，是一个json文件，这个后面会用到。
 ![IP列表](https://upload-images.jianshu.io/upload_images/3028987-99fd8f00e25c51c7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-2. **下载ss客户端**
+2 **下载ss客户端**
 https://github.com/shadowsocks/ShadowsocksX-NG/releases
 这个客户端（俗称"纸飞机"）是开源的，原作者@clowwindy停止更新ShadowsocksX之后，其他开发者用Swift重写了一版ShadowsocksX-NG，之后都在NG版本进行更新。
 ![纸飞机](https://upload-images.jianshu.io/upload_images/3028987-97866c1a7884d2ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -50,7 +50,7 @@ https://github.com/shadowsocks/ShadowsocksX-NG/releases
 可能有些人会下载不下来，楼主在家里就下载不下来，网速几乎为0，我这里提供一个备用的ShadowsocksX的下载地址，你可以先用这个配置好VPN后，连上VPN在重新下载上面客户端，就可以下载下来了。
 https://www.sednax.com/download.php
 
-3. **配置和使用**
+3 **配置和使用**
 打开ss客户端，选择 服务器-导入服务器配置文件，选择之前保存的json配置文件，点击确定。配置成功后，效果如下图。想切IP就直接点服务器里面不同的IP就行了。
 ![导入服务器配置文件](https://upload-images.jianshu.io/upload_images/3028987-8c17d13b43a5ed57.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
@@ -75,7 +75,7 @@ Chrome浏览器：PAC和全局模式都正常。
 
 至此，已经可以满足"正常"用户的使用需求了。骑上纸飞机开起墙外的世界吧！
 
-# 高级篇
+## 高级篇
 
 前面提到很多次，全局模式并不能真正做到全局，不能让电脑整个网络(所有应用程序)都走ss代理。但有时我们确实会有一些需求，比如
 我想用Xcode上传包到iTuneConnect后台，但不想暴露自己真实的IP；
@@ -93,10 +93,10 @@ https://www.proxifier.com/
 P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 **配置**
-1. 打开Proxifier，点击Proxies - Add 添加一个新代理，请按下图填写，**注意这里的端口号Port，需要根据你自己的情况填**。具体的，先把ss客户端启动，然后切到全局模式，再查看系统网络SOCKS代理的端口是多少（系统偏好设置-网络-高级-代理），把这个端口号填入。
+1 打开Proxifier，点击Proxies - Add 添加一个新代理，请按下图填写，**注意这里的端口号Port，需要根据你自己的情况填**。具体的，先把ss客户端启动，然后切到全局模式，再查看系统网络SOCKS代理的端口是多少（系统偏好设置-网络-高级-代理），把这个端口号填入。
 ![Proxifier添加新的代理](https://upload-images.jianshu.io/upload_images/3028987-3dd94020665b2609.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ![查看系统网络SOCKS代理的端口号](https://upload-images.jianshu.io/upload_images/3028987-e11906028e630432.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-2. 设置Rules，点击Proxies - Rules，把Default的Action选择成刚刚我们添加的Proxy，其它选项都是Any，如下图。
+2 设置Rules，点击Proxies - Rules，把Default的Action选择成刚刚我们添加的Proxy，其它选项都是Any，如下图。
 ![图片.png](https://upload-images.jianshu.io/upload_images/3028987-16a4ed48a8ace14e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 至此就配置完了。
 
@@ -107,7 +107,7 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 是否设置成功了，你可以这样验证，在PAC模式百度搜"ip"看看你的IP是否是是ss客户端配置的IP。
 因为走ss本身就多了一道开销，加上proxifier开销又进一步，所以需要用的时候在开启，避免影响网速。
 
-# iOS篇
+## iOS篇
 好人做到底，送佛送到西，楼主额外送一点福利吧。
 看完上面的文章，你应该明白了通过ss翻墙只需要两条：一个ss配置信息，一个ss配置工具。
 推荐一个中国商店免费的VPN工具——[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)
