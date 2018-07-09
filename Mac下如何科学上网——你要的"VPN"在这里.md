@@ -43,6 +43,7 @@ https://portal.holytech.tech/knowledgebase.php
 ![IP列表](https://upload-images.jianshu.io/upload_images/3028987-99fd8f00e25c51c7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 2 **下载ss客户端**
+
 https://github.com/shadowsocks/ShadowsocksX-NG/releases
 这个客户端（俗称"纸飞机"）是开源的，原作者@clowwindy停止更新ShadowsocksX之后，其他开发者用Swift重写了一版ShadowsocksX-NG，之后都在NG版本进行更新。
 ![纸飞机](https://upload-images.jianshu.io/upload_images/3028987-97866c1a7884d2ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -52,6 +53,7 @@ https://github.com/shadowsocks/ShadowsocksX-NG/releases
 https://www.sednax.com/download.php
 
 3 **配置和使用**
+
 打开ss客户端，选择 服务器-导入服务器配置文件，选择之前保存的json配置文件，点击确定。配置成功后，效果如下图。想切IP就直接点服务器里面不同的IP就行了。
 ![导入服务器配置文件](https://upload-images.jianshu.io/upload_images/3028987-8c17d13b43a5ed57.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
@@ -94,6 +96,7 @@ https://www.proxifier.com/
 P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 **配置**
+
 1 打开Proxifier，点击Proxies - Add 添加一个新代理，请按下图填写，**注意这里的端口号Port，需要根据你自己的情况填**。具体的，先把ss客户端启动，然后切到全局模式，再查看系统网络SOCKS代理的端口是多少（系统偏好设置-网络-高级-代理），把这个端口号填入。
 ![Proxifier添加新的代理](https://upload-images.jianshu.io/upload_images/3028987-3dd94020665b2609.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ![查看系统网络SOCKS代理的端口号](https://upload-images.jianshu.io/upload_images/3028987-e11906028e630432.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
