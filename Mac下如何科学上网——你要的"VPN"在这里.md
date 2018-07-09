@@ -52,15 +52,18 @@ https://portal.holytech.tech/knowledgebase.php
 
 https://github.com/shadowsocks/ShadowsocksX-NG/releases
 这个客户端（俗称"纸飞机"）是开源的，原作者@clowwindy停止更新ShadowsocksX之后，其他开发者用Swift重写了一版ShadowsocksX-NG，之后都在NG版本进行更新。
+
 ![纸飞机](https://upload-images.jianshu.io/upload_images/3028987-97866c1a7884d2ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![下载ss客户端](https://upload-images.jianshu.io/upload_images/3028987-8ef85ccaae2cd3ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 可能有些人会下载不下来，楼主在家里就下载不下来，网速几乎为0，我这里提供一个备用的ShadowsocksX的下载地址，你可以先用这个配置好VPN后，连上VPN在重新下载上面客户端，就可以下载下来了。
 https://www.sednax.com/download.php
 
 3 **配置和使用**
 
 打开ss客户端，选择 服务器-导入服务器配置文件，选择之前保存的json配置文件，点击确定。配置成功后，效果如下图。想切IP就直接点服务器里面不同的IP就行了。
+
 ![导入服务器配置文件](https://upload-images.jianshu.io/upload_images/3028987-8c17d13b43a5ed57.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 点击"打开 Shadowsocks"，可以看到纸飞机被点亮了，这说明ss代理已经启动，访问https://www.google.com.hk试试吧！
@@ -72,7 +75,9 @@ PAC模式就是自动判断走不走ss，比如国内的网站不走ss，需要�
 全局模式
 全局模式顾名思义就是所有的网络请求都走ss代理，但是全局模式并不全局，后面高级篇会讲到。
 开启全局模式，Chrome浏览器可以正常工作，并且确实所有的网络都走的ss，下面我们分别在PAC模式和全局模式下百度搜索"ip"验证。
+
 ![PAC模式下](https://upload-images.jianshu.io/upload_images/3028987-7615e76d3cc23a74.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 ![全局模式下](https://upload-images.jianshu.io/upload_images/3028987-fceb60445c17a5e5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 浏览器兼容性问题
@@ -80,6 +85,7 @@ PAC模式就是自动判断走不走ss，比如国内的网站不走ss，需要�
 火狐浏览器：PAC模式下正常，且能翻墙；全局模式没法上网，无论是国内还是国外的。
 Chrome浏览器：PAC和全局模式都正常。
 因为楼主比较习惯使用火狐浏览器，摸索了一下，解决全局模式下火狐无法上网的问题（非最终方案，请看高级篇）
+
 ![火狐浏览器配置](https://upload-images.jianshu.io/upload_images/3028987-527fd89b8abb4db7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 至此，已经可以满足"正常"用户的使用需求了。骑上纸飞机开起墙外的世界吧！
@@ -92,6 +98,7 @@ Chrome浏览器：PAC和全局模式都正常。
 我想在不修改火狐浏览器默认配置的情况下，实现"全局模式"。
 
 这里需要借助另一款神器——**proxiffer**，它的作用就是让电脑的所有网络请求都走ss代理，从而实现类似VPN的效果。
+
 ![Proxifier](https://upload-images.jianshu.io/upload_images/3028987-11df160ff86d6b8c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 **下载客户端**
@@ -104,9 +111,13 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 **配置**
 
 1 打开Proxifier，点击Proxies - Add 添加一个新代理，请按下图填写，**注意这里的端口号Port，需要根据你自己的情况填**。具体的，先把ss客户端启动，然后切到全局模式，再查看系统网络SOCKS代理的端口是多少（系统偏好设置-网络-高级-代理），把这个端口号填入。
+
 ![Proxifier添加新的代理](https://upload-images.jianshu.io/upload_images/3028987-3dd94020665b2609.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 ![查看系统网络SOCKS代理的端口号](https://upload-images.jianshu.io/upload_images/3028987-e11906028e630432.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 2 设置Rules，点击Proxies - Rules，把Default的Action选择成刚刚我们添加的Proxy，其它选项都是Any，如下图。
+
 ![图片.png](https://upload-images.jianshu.io/upload_images/3028987-16a4ed48a8ace14e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 至此就配置完了。
 
@@ -121,10 +132,13 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 好人做到底，送佛送到西，楼主额外送一点福利吧。
 看完上面的文章，你应该明白了通过ss翻墙只需要两条：一个ss配置信息，一个ss配置工具。
 推荐一个中国商店免费的VPN工具——[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)
+
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 在网站上登录你花钱买的账号，找到配置信息对应的二维码，点开，打开SsrConnectPro扫一扫就可以自动把配置信息保存起来。
 ![获取配置信息二维码](https://upload-images.jianshu.io/upload_images/3028987-dbbbd655c79344ff.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 获取ss配置信息后，在SsrConnectPro中点击 Connect 启动VPN，如果VPN连接成功手机顶部会有"VPN"的标志。
+
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-cd5a9260e5d62400.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 恭喜你，现在可以愉快地通过iOS设备翻墙了！
