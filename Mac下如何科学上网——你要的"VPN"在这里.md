@@ -8,6 +8,7 @@
 
 ## 废话篇
 楼主也是从小白一路摸索着过来的。分享下自己的历经。
+
 为了翻墙，楼主也尝试过很多方法，蓝灯、FreeVPN、搬瓦工。蓝灯是最早出现的一批免费VPN之一，后来被国家封了用不了了。FreeVPN是Mac AppStore少有的免费的VPN，曾经也比较好用，自从Mac更新到10.13.4就一直闪退，楼主也在网上找了各种资料也没有解决这个问题，最终放弃了。
 楼主很抠的，不想花钱，但是工作需求越来越强烈，于是也开始搜集付费VPN的方案，楼主听得最多的就是自建服务器搭梯子，于是就有了搬瓦工的尝试。
 ### 搬瓦工
@@ -34,7 +35,9 @@ SS比VPN更轻量，成本更低，传递速率更快，配置更方便可以通
 1 **购买账号**
 
 https://portal.holytech.tech/knowledgebase.php
+
 登录这个网站，注册一个账号。这个网站是什么来头我没查出来，不过我同事用的好推荐我的。
+
 点击 服务-订购新的服务
 
 ![新建订单](https://upload-images.jianshu.io/upload_images/3028987-7eea7c3f4ec3373a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -42,9 +45,11 @@ https://portal.holytech.tech/knowledgebase.php
 选择商品，前两个是有流量限制的，最后一个包年的没有流量限制，一年的费用是$16（约￥106），我们选择最后一个。
 
 ![选择包年](https://upload-images.jianshu.io/upload_images/3028987-4f2669b9691b0096.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 点击下一步，会让你输一个密码，这个密码是以后连接ss时用到的后面还可以改。按照提示往下走，最后让你选择支付方式（下图），选择"Alipay"支付宝支付，上面的名字公司等信息好像不需要填，楼主记不清了。
 
 ![选择支付宝支付](https://upload-images.jianshu.io/upload_images/3028987-41f458b73e5f22d9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 支付完成后，服务-我的服务，进入产品详情页（下图），可以看到已经有很多IP可以供你使用了。这里展示的是ss配置信息，你还需要一个ss客户端。先点击"下载所有配置文件"，是一个json文件，这个后面会用到。
 
 ![IP列表](https://upload-images.jianshu.io/upload_images/3028987-99fd8f00e25c51c7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -52,6 +57,7 @@ https://portal.holytech.tech/knowledgebase.php
 2 **下载ss客户端**
 
 https://github.com/shadowsocks/ShadowsocksX-NG/releases
+
 这个客户端（俗称"纸飞机"）是开源的，原作者@clowwindy停止更新ShadowsocksX之后，其他开发者用Swift重写了一版ShadowsocksX-NG，之后都在NG版本进行更新。
 
 ![纸飞机](https://upload-images.jianshu.io/upload_images/3028987-97866c1a7884d2ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -59,6 +65,7 @@ https://github.com/shadowsocks/ShadowsocksX-NG/releases
 ![下载ss客户端](https://upload-images.jianshu.io/upload_images/3028987-8ef85ccaae2cd3ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 可能有些人会下载不下来，楼主在家里就下载不下来，网速几乎为0，我这里提供一个备用的ShadowsocksX的下载地址，你可以先用这个配置好VPN后，连上VPN在重新下载上面客户端，就可以下载下来了。
+
 https://www.sednax.com/download.php
 
 3 **配置和使用**
@@ -77,6 +84,7 @@ PAC模式就是自动判断走不走ss，比如国内的网站不走ss，需要�
 全局模式
 
 全局模式顾名思义就是所有的网络请求都走ss代理，但是全局模式并不全局，后面高级篇会讲到。
+
 开启全局模式，Chrome浏览器可以正常工作，并且确实所有的网络都走的ss，下面我们分别在PAC模式和全局模式下百度搜索"ip"验证。
 
 ![PAC模式下](https://upload-images.jianshu.io/upload_images/3028987-7615e76d3cc23a74.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -88,7 +96,9 @@ PAC模式就是自动判断走不走ss，比如国内的网站不走ss，需要�
 全局模式可能会导致一些应用程序没法正常上网，比如火狐浏览器。
 
 火狐浏览器：PAC模式下正常，且能翻墙；全局模式没法上网，无论是国内还是国外的。
+
 Chrome浏览器：PAC和全局模式都正常。
+
 因为楼主比较习惯使用火狐浏览器，摸索了一下，解决全局模式下火狐无法上网的问题（非最终方案，请看高级篇）
 
 ![火狐浏览器配置](https://upload-images.jianshu.io/upload_images/3028987-527fd89b8abb4db7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -98,8 +108,11 @@ Chrome浏览器：PAC和全局模式都正常。
 ## 高级篇
 
 前面提到很多次，全局模式并不能真正做到全局，不能让电脑整个网络(所有应用程序)都走ss代理。但有时我们确实会有一些需求，比如
+
 我想用Xcode上传包到iTuneConnect后台，但不想暴露自己真实的IP；
+
 我想让终端也能走ss代理，能访问到外网。
+
 我想在不修改火狐浏览器默认配置的情况下，实现"全局模式"。
 
 这里需要借助另一款神器——**proxiffer**，它的作用就是让电脑的所有网络请求都走ss代理，从而实现类似VPN的效果。
@@ -109,8 +122,11 @@ Chrome浏览器：PAC和全局模式都正常。
 **下载客户端**
 
 proxiffer官方下载地址（需要翻墙）
+
 https://www.proxifier.com/
+
 注册码
+
 P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 **配置**
@@ -124,24 +140,32 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 2 设置Rules，点击Proxies - Rules，把Default的Action选择成刚刚我们添加的Proxy，其它选项都是Any，如下图。
 
 ![图片.png](https://upload-images.jianshu.io/upload_images/3028987-16a4ed48a8ace14e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 至此就配置完了。
 
 **使用**
 
 **如果想使用全局代理，ss客户端必须Proxifier同时使用，且ss客户端必须是PAC模式！！！**
+
 如果只开了proxifier，或ss客户端设置为全局模式，整个电脑都会没法上网！
+
 是否设置成功了，你可以这样验证，在PAC模式百度搜"ip"看看你的IP是否是是ss客户端配置的IP。
+
 因为走ss本身就多了一道开销，加上proxifier开销又进一步，所以需要用的时候在开启，避免影响网速。
 
 ## iOS篇
 好人做到底，送佛送到西，楼主额外送一点福利吧。
+
 看完上面的文章，你应该明白了通过ss翻墙只需要两条：一个ss配置信息，一个ss配置工具。
+
 推荐一个中国商店免费的VPN工具——[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 在网站上登录你花钱买的账号，找到配置信息对应的二维码，点开，打开SsrConnectPro扫一扫就可以自动把配置信息保存起来。
+
 ![获取配置信息二维码](https://upload-images.jianshu.io/upload_images/3028987-dbbbd655c79344ff.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 获取ss配置信息后，在SsrConnectPro中点击 Connect 启动VPN，如果VPN连接成功手机顶部会有"VPN"的标志。
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-cd5a9260e5d62400.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
