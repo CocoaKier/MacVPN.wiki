@@ -38,6 +38,7 @@ https://portal.holytech.tech/knowledgebase.php
 点击 服务-订购新的服务
 
 ![新建订单](https://upload-images.jianshu.io/upload_images/3028987-7eea7c3f4ec3373a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 选择商品，前两个是有流量限制的，最后一个包年的没有流量限制，一年的费用是$16（约￥106），我们选择最后一个。
 
 ![选择包年](https://upload-images.jianshu.io/upload_images/3028987-4f2669b9691b0096.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
