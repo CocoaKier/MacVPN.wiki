@@ -36,12 +36,16 @@ SS比VPN更轻量，成本更低，传递速率更快，配置更方便可以通
 https://portal.holytech.tech/knowledgebase.php
 登录这个网站，注册一个账号。这个网站是什么来头我没查出来，不过我同事用的好推荐我的。
 点击 服务-订购新的服务
+
 ![新建订单](https://upload-images.jianshu.io/upload_images/3028987-7eea7c3f4ec3373a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 选择商品，前两个是有流量限制的，最后一个包年的没有流量限制，一年的费用是$16（约￥106），我们选择最后一个。
+
 ![选择包年](https://upload-images.jianshu.io/upload_images/3028987-4f2669b9691b0096.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 点击下一步，会让你输一个密码，这个密码是以后连接ss时用到的后面还可以改。按照提示往下走，最后让你选择支付方式（下图），选择"Alipay"支付宝支付，上面的名字公司等信息好像不需要填，楼主记不清了。
+
 ![选择支付宝支付](https://upload-images.jianshu.io/upload_images/3028987-41f458b73e5f22d9.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 支付完成后，服务-我的服务，进入产品详情页（下图），可以看到已经有很多IP可以供你使用了。这里展示的是ss配置信息，你还需要一个ss客户端。先点击"下载所有配置文件"，是一个json文件，这个后面会用到。
+
 ![IP列表](https://upload-images.jianshu.io/upload_images/3028987-99fd8f00e25c51c7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 2 **下载ss客户端**
