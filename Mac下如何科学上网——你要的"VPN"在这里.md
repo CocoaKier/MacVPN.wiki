@@ -34,7 +34,7 @@ SS比VPN更轻量，成本更低，传递速率更快，配置更方便可以通
 
 1 **购买账号**
 
-https://portal.holytech.tech/knowledgebase.php
+https://portal.holytech.tech/aff.php?aff=532
 
 登录这个网站，注册一个账号。这个网站是什么来头我没查出来，不过我同事用的好推荐我的。
 
