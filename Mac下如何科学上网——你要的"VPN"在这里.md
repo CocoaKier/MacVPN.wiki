@@ -7,7 +7,7 @@
 * 全局代理（高级篇），不仅仅浏览器可以走"VPN"，还可以使整个电脑网络走"VPN"，完美模拟国外网络
 
 ## 废话篇
-~~楼主也是从小白一路摸索着过来的。分享下自己的历经。~~
+楼主也是从小白一路摸索着过来的。分享下自己的历经。
 
 为了翻墙，楼主也尝试过很多方法，蓝灯、FreeVPN、搬瓦工。蓝灯是最早出现的一批免费VPN之一，后来被国家封了用不了了。FreeVPN是Mac AppStore少有的免费的VPN，曾经也比较好用，自从Mac更新到10.13.4就一直闪退，楼主也在网上找了各种资料也没有解决这个问题，最终放弃了。
 楼主很抠的，不想花钱，但是工作需求越来越强烈，于是也开始搜集付费VPN的方案，楼主听得最多的就是自建服务器搭梯子，于是就有了搬瓦工的尝试。
@@ -157,8 +157,6 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 看完上面的文章，你应该明白了通过ss翻墙只需要两条：一个ss配置信息，一个ss配置工具。
 
 推荐一个中国商店免费的VPN工具——[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)
-***
-
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
