@@ -156,7 +156,7 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 看完上面的文章，你应该明白了通过ss翻墙只需要两条：一个ss配置信息，一个ss配置工具。
 
-推荐一个中国商店免费的VPN工具——[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)
+推荐一个中国商店免费的VPN工具——~~[SsrConnectPro](https://itunes.apple.com/cn/app/id1272045249?mt=8&at=1l3vntR&ct=qm)~~（已下架）
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
