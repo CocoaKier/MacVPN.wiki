@@ -160,6 +160,14 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
+中国区，目前可以用这个，appStore搜 ScanWingy，或者PC打开下列链接，鼠标移到中间Apple ID那出来个二维码用系统相机扫描下载（[如何快速下载一个App](https://www.jianshu.com/p/1be092e00c6f)）
+https://www.qimai.cn/app/rank/appid/1441943464/country/cn
+
+如果你的国外的苹果账号，在国外appStore还可以下载这个，Potatso Lite（[如何申请一个国外的Apple ID](https://mp.weixin.qq.com/s/Yl_EhklvZ4vVF5WVSIMl7w)）
+https://www.qimai.cn/app/baseinfo/appid/1239860606/country/us
+
+下载后的使用原理都是一样的，打开App扫码添加ss配置，启动。下面是SsrConnectPro的使用教程，可以参考下。
+
 在网站上登录你花钱买的账号，找到配置信息对应的二维码，点开，打开SsrConnectPro扫一扫就可以自动把配置信息保存起来。
 
 ![获取配置信息二维码](https://upload-images.jianshu.io/upload_images/3028987-dbbbd655c79344ff.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
