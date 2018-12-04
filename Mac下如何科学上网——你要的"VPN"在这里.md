@@ -58,6 +58,9 @@ https://portal.holytech.tech/aff.php?aff=532
 
 https://github.com/shadowsocks/ShadowsocksX-NG/releases
 
+（有网友反馈，最新版本的导入配置文件会有问题，楼主用的是1.7.1的没问题，如果你用最新版本的有问题，可以尝试下载1.7.1版本的
+https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.7.1）
+
 这个客户端（俗称"纸飞机"）是开源的，原作者@clowwindy停止更新ShadowsocksX之后，其他开发者用Swift重写了一版ShadowsocksX-NG，之后都在NG版本进行更新。
 
 ![纸飞机](https://upload-images.jianshu.io/upload_images/3028987-97866c1a7884d2ef.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
