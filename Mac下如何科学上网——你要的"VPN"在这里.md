@@ -170,13 +170,15 @@ P427L-9Y552-5433E-8DSR3-58Z68（MAC）
 
 ![SsrConnectPro](https://upload-images.jianshu.io/upload_images/3028987-5f399081c17a8e93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-中国区，目前可以用这个，appStore搜 ScanWingy，或者PC打开下列链接，鼠标移到中间Apple ID那出来个二维码用系统相机扫描下载（[如何快速下载一个App](https://www.jianshu.com/p/1be092e00c6f)）
+~~中国区，目前可以用这个，appStore搜 ScanWingy~~(已下架)，或者PC打开下列链接，鼠标移到中间Apple ID那出来个二维码用系统相机扫描下载（[如何快速下载一个App](https://www.jianshu.com/p/1be092e00c6f)）
 
 https://www.qimai.cn/app/rank/appid/1441943464/country/cn
 
 如果你有国外的苹果账号（[如何申请一个国外的Apple ID](https://mp.weixin.qq.com/s/Yl_EhklvZ4vVF5WVSIMl7w)），在国外appStore还可以下载这个，Potatso Lite
 
 https://www.qimai.cn/app/baseinfo/appid/1239860606/country/us
+
+**如果你找到一个可用的VPN(特别是中国区)并下载了，千万别手欠删了，因为不说定哪天就下架了！**
 
 下载后的使用原理都是一样的，打开App扫码添加ss配置，启动。下面是SsrConnectPro的使用教程，可以参考下。
 
