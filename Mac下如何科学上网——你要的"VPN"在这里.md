@@ -32,6 +32,8 @@ SS比VPN更轻量，成本更低，传递速率更快，配置更方便可以通
 ## 方案篇
 我的这个方案就是采用的技术就是SS。一句话概括就是：买一个SS账号，下载一个SS客户端。
 
+（另外一个新方案可以参考我的另一篇文章[Mac下如何科学上网——新方案V2Ray](https://github.com/CocoaKier/MacVPN/wiki/Mac%E4%B8%8B%E5%A6%82%E4%BD%95%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E2%80%94%E2%80%94%E6%96%B0%E6%96%B9%E6%A1%88V2Ray)）
+
 1 **购买账号**
 
 https://portal.holytech.tech/aff.php?aff=532
