@@ -96,7 +96,9 @@ clashX也是和上面服务提供商（HOLYTECH）配合比较好的软件（HOL
 
 ### 高级篇
 
-V2Ray这套方案同样可以和Proxifier配合可以实现让MacApp(比如终端、Xcode)走代理。
+V2Ray这套方案同样可以和Proxifier配合可以实现让MacApp(比如终端、Xcode)走代理。
+
+请先阅读[《Mac下如何科学上网——你要的"VPN"在这里》](https://github.com/CocoaKier/MacVPN/wiki/Mac%E4%B8%8B%E5%A6%82%E4%BD%95%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E2%80%94%E2%80%94%E4%BD%A0%E8%A6%81%E7%9A%84%22VPN%22%E5%9C%A8%E8%BF%99%E9%87%8C)里的高级篇。
 
 打开clashX控制台
 
