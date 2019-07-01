@@ -71,6 +71,8 @@ V2Ray的主流软件——[V2RayX](https://github.com/Cenmrev/V2RayX/releases)
 
 clashX也是和上面服务提供商（HOLYTECH）配合比较好的软件（HOLYTECH官网提供的教程居然是V2RayX的，反而没有clashX，也是让人捉急），且支持中文。
 
+**（我目前使用的是v1.9.11版本，推荐使用此版本。最新版本v1.10.0好像有问题，批量拉取配置地址失败。）**
+
 3 **配置客户端**
 
 本文以clashX为主，讲述如何配置。V2Ray的配置可以参考，这篇博文[V2RayX使用教程](https://wiki.v2rayx.org/mac.html  )。
