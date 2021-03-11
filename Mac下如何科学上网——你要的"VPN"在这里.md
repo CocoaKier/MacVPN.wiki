@@ -1,3 +1,5 @@
+## 此方案已淘汰，请使用新的方案：[Mac下如何科学上网——新方案V2Ray](https://github.com/CocoaKier/MacVPN/wiki/Mac%E4%B8%8B%E5%A6%82%E4%BD%95%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E2%80%94%E2%80%94%E6%96%B0%E6%96%B9%E6%A1%88V2Ray)
+
 ## 通过本文你可以实现下列目标
 * 翻墙
 * 操作简单，无需自建服务器，只需买个账号、下载一个ss客户端即可
@@ -201,22 +203,3 @@ https://www.qimai.cn/app/baseinfo/appid/1239860606/country/us
 https://telegra.ph/%E4%B8%80%E4%BB%BD%E7%B0%A1%E5%96%AE%E7%9A%84SS%E5%92%8CSSR%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-03-02
 
 **转载请注明出处，谢谢！**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
