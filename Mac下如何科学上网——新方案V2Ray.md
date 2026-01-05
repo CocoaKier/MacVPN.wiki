@@ -40,7 +40,7 @@ V2Ray 有下面的缺点：
 
 1 **购买服务**
 
-https://portal.holytech.tech/aff.php?aff=532（$16包年，主打一个便宜，十个节点，不限设备，网速一般，偶尔用一下可以考虑）
+https://portal.holytech.tech/aff.php?aff=532（$16包年，主打一个便宜，十个节点，不限设备，网速一般，偶尔用一下可以考虑）  
 https://cdn0606.manage.hitun.io/auth/register?affid=410625（海豚湾，服务稳定，节点几十个，网速较快，按流量计费，￥550 6TB 一年有效期 8台设备，推荐）
 
 登录这个网站，注册一个账号。下单后不满意可以在产品详情页申请退款。
